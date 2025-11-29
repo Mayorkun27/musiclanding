@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Monoton&family=Oswald:wght@200..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- <link rel="stylesheet" href="styles.css"> -->
+    <link rel="stylesheet" href="output.css">
+    <script src="https://kit.fontawesome.com/9d8bd846f3.js" crossorigin="anonymous"></script>
+  </head>
+  <body>
+    <div class="w-screen h-screen relative overflow-hidden">
+        <div class="cursor-circle"></div>
+        <video 
+            class="w-full lg:h-[230%] h-full object-cover object-center"
+            autoplay
+            muted
+            loop
+        >
+            <source src="media/canvas.mp4" />
+        </video>
+        <div class="absolute z-9 inset-0 bg-linear-to-b from-black/50 via-black/50 to-black md:px-8 px-4 py-4 flex flex-col items-center justify-between">
+            <div class=""></div>
+
+            <div class="text-center">
+                <h3 class="md:text-[10rem] text-[7rem] leading-40 text-white font- font-[Monoton] title">Bobo</h3>
+                <p class="text-white font-[Monoton]"><span class="artist-name md:text-[30px] text-[24px] font-[Oswald]">Adekunle Gold</span> &nbsp;&nbsp;&nbsp; ft &nbsp;&nbsp;&nbsp; <span class="artist-name md:text-[30px] text-[24px] font-[Oswald]">Lojay</span> &nbsp;&nbsp;&nbsp; ft &nbsp;&nbsp;&nbsp; <span class="artist-name md:text-[30px] text-[24px] font-[Oswald]">Shoday</span></p>
+            </div>
+
+            <div class="w-full text-white flex md:flex-row flex-col md:gap-0 gap-4 items-center justify-between">
+                <p class="font-[Work Sans] md:w-auto w-full flex md:flex-col flex-row  justify-between md:items-start items-center text-sm drop-shadow-lg tracking-wider font-extrabold"><span class="text-white/60 text-xs  capitalize font-[Oswald]"><i class="fa-regular fa-calendar me-2"></i>Release date:</span> <br> <span class="">September 5, 2025</span></p>
+                <div class="music-player lg:w-[500px] md:w-[300px] w-full flex items-cener justify-center">
+                    <iframe data-testid="embed-iframe" style="border-radius:10px;" src="https://open.spotify.com/embed/track/48fNM8TUHTZbndUYoWnEUy?utm_source=generator" width="105%" height="100%" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                </div>
+                <p class="font-[Work Sans] md:w-auto w-full flex md:flex-col flex-row md:justify-start  justify-between md:items-start items-center text-sm drop-shadow-lg tracking-wider font-extrabold"><span class="text-white/60 text-xs  capitalize font-[Oswald]"><i class="fa-solid fa-play me-2"></i>play duration</span> <br> <span class="">3Min : 02Sec</span></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

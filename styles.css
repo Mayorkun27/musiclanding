@@ -1,0 +1,80 @@
+/* font-family: "Oswald", sans-serif;
+font-family: "Monoton", sans-serif;
+font-family: "Work Sans", sans-serif; */
+@import "tailwindcss";
+* {
+    box-sizing: border-box;
+}
+.title {
+    text-shadow: 3px 3px 20px red;
+    animation: blink 1s ease-in-out 2s infinite forwards alternate-reverse;
+}
+
+@keyframes blink {
+    0% {
+        text-shadow: 3px 3px 20px transparent;
+    }
+    10% {
+        text-shadow: 3px 3px 20px yellow;
+    }
+    20% {
+        text-shadow: 3px 3px 20px green;
+    }
+    50% {
+        text-shadow: 3px 3px 20px gray;
+    }
+    70% {
+        text-shadow: 3px 3px 20px blue;
+    }
+    80% {
+        text-shadow: 3px 3px 20px white;
+    }
+    100% {
+        text-shadow: 3px 3px 20px rebeccapurple;
+    }
+}
+
+.cursor-circle {
+    width: 50px;
+    height: 50px;
+    border: 2px solid white;
+    background-image: url("./media/cursor.png");
+    background-position: center;
+    background-size: contain;
+    border-radius: 50%;
+    position: fixed; /* Keeps it relative to the viewport */
+    pointer-events: none; /* Allows clicks to pass through to elements beneath it */
+    transform: translate(-50%, -50%); /* Centers the circle precisely on the cursor tip */
+    transition: transform 0.1s ease-out; /* Optional: adds a smooth trailing effect */
+    z-index: 9999;
+    animation: changecursorcolor 10s ease-in-out 2s infinite forwards alternate-reverse;
+}
+
+@keyframes changecursorcolor {
+    0% {
+        border-color: transparent;
+    }
+    10% {
+        border-color: yellow;
+    }
+    20% {
+        border-color: green;
+    }
+    50% {
+        border-color: gray;
+    }
+    70% {
+        border-color: blue;
+    }
+    80% {
+        border-color: white;
+    }
+    100% {
+        border-color: rebeccapurple;
+    }
+}
+
+.music-player{
+    height: 90px;
+    overflow: hidden;
+}
